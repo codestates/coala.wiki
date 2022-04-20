@@ -99,8 +99,8 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 ## 파일 & 생성자 이름 - Pascal-case
 - ClientSide
 ## node & npm 버전 통일
-- Node v??
-- NPM v??
+- Node v16.14.2
+- NPM v8.5.0
 
 ## 커뮤니케이션 규칙
 - 주말 작업 있으시면 미리 알려주세요. (디스코드 사용)
