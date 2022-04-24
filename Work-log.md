@@ -3,7 +3,7 @@
 
 ***
 ## System Architecture
-![image](https://user-images.githubusercontent.com/81334373/163319993-184f11dd-48d4-4280-adf6-361e1c06ff0d.png)
+![image](https://user-images.githubusercontent.com/81334373/164965541-af88994b-0f9e-447f-b420-08152b7449f4.png)
 
 ***
 
