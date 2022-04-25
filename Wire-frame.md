@@ -2,22 +2,26 @@ Figma Link
 https://www.figma.com/file/eRcnNgYJoOXmwkIy0epA8I/coala?node-id=0%3A1
 
 ## Home
-![image](https://user-images.githubusercontent.com/81334373/164126734-4446eb45-e798-4e86-b1b1-b3e33668618c.png)
+navbar 스택선택시 검색하고싶은 프로그래밍언어 카테고리 모달이 생긴다.
+![image](https://user-images.githubusercontent.com/53036141/165036622-99d85452-28af-400b-b042-ecdec619e870.png)
 
 ## Login
-![image](https://user-images.githubusercontent.com/81334373/164126791-30e39d39-fba0-4bd8-b2de-d5dcd67bb6cb.png)
+<img width="806" alt="image" src="https://user-images.githubusercontent.com/53036141/165037032-9c8549af-6fef-420d-bd9b-75bbdbd04ac1.png">
 
 ## Signup
-![image](https://user-images.githubusercontent.com/81334373/164126936-773f3058-9058-4e77-a2e9-c222f657a17f.png)
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/53036141/165037178-001a6218-3e5e-492d-a4a4-ddf729d07a0f.png">
 
 ## Login 후 Home 화면
-![image](https://user-images.githubusercontent.com/81334373/164126990-ab841195-383b-48d0-bca2-368395dd653f.png)
+<img width="863" alt="image" src="https://user-images.githubusercontent.com/53036141/165037375-f1bacb5e-7410-4643-9db1-5620701e95d2.png">
 
 ## My Page
-![image](https://user-images.githubusercontent.com/81334373/164127065-a2915128-e18c-4e16-b009-4254ffb289b7.png)
+<img width="789" alt="image" src="https://user-images.githubusercontent.com/53036141/165037483-bf514dbd-f0b8-4e30-9965-50b99c213127.png">
+### 유저정보 수정모달
+<img width="604" alt="image" src="https://user-images.githubusercontent.com/53036141/165037594-9573c9fd-ed03-43c9-adce-89526157ced9.png">
+
 
 ## Post
-![image](https://user-images.githubusercontent.com/81334373/164127147-98cbdc08-d8d5-4654-a07a-6f06f47f0e24.png)
+<img width="789" alt="image" src="https://user-images.githubusercontent.com/53036141/165037637-c5a8fdaa-0eb0-4bf4-a770-3f238419a82b.png">
 
 ## Chat
 ![image](https://user-images.githubusercontent.com/81334373/164127303-15c9d869-bad9-450d-9f6e-1b6e24a63a77.png)
