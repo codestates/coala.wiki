@@ -1,3 +1,3 @@
-# Home
-# Login, Logout, Signup, Signout
+## Home
+## Login, Logout, Signup, Signout
 #
