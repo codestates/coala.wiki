@@ -1,15 +1,12 @@
-## **Team Coala🐨**
-
+# **Team Coala🐨**
 ***
-## System Architecture
-![image]()
-
-***
-
 ## 팀원 소개
+|z|<img src="https://cdn.discordapp.com/attachments/918179432664018944/974216973321916426/unknown.png" width="100" height="100"/>|z|<img src="https://cdn.discordapp.com/attachments/965505616560918540/974210113567088670/KakaoTalk_Image_2022-05-07-02-07-59.jpeg" width="100" height="100"/>|
+|-|-|-|-|
+|신성한|정여진|최민혁|최성민|
 
 
-### 신성한
+## 신성한
 
 - **Github id** : holy-sin
 - **Position** : Back-end
