@@ -1,18 +1,15 @@
-## 팀명 **Coala**
-코딩 알려주는 라이브 채팅
+## **Team Coala🐨**
 
 ***
 ## System Architecture
-![image](https://user-images.githubusercontent.com/81334373/164965541-af88994b-0f9e-447f-b420-08152b7449f4.png)
+![image]()
 
 ***
 
 ## 팀원 소개
 
-<details>
-<summary>신성한</summary>
 
-<div markdown="1">
+### 신성한
 
 - **Github id** : holy-sin
 - **Position** : Back-end
@@ -25,8 +22,6 @@
   - **Back**
     - ㅇㅇ
 
-</div>
-</details>
 
 <details>
 <summary>정여진</summary>
