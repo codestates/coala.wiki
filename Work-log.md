@@ -70,7 +70,7 @@
 ## 최성민
 
 - **Position / role** : Front-end / member
-- **Stack** : ㅇㅇ
+- **Stack** : react, redux, redux-thunk, react-query, firebase, axios, styled-components 
 <details>
 <summary>🧑‍💻Contribution</summary>
 <div markdown="1">
