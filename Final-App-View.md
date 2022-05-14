@@ -1,10 +1,52 @@
-## Home
-## Login, Logout, Signup, Signout
-#
+## FINAL APP VIEW
+<details>
+<summary> Main Page</summary>
+<div markdown="1">
+  
+- 무한스크롤
+<img src="https://user-images.githubusercontent.com/53036141/168415595-1aaecf92-6901-48df-8ab8-58368589a8fc.gif" width="480" height="450"/>
+
+- 네비를 활용한 컨텐츠 필터링
+<img src="https://user-images.githubusercontent.com/53036141/168415847-2bd97355-04bc-4e06-b4a1-3ac3e7b904b2.gif"  width="480" height="450"/>
+
+- 키워드 검색으로 통한 컨텐츠 필터링
+<img src="https://user-images.githubusercontent.com/53036141/168415919-6e25df5e-9a5c-4cb3-9775-c145219c6356.gif"  width="480" height="450"/>
+
+- 메인페이지 반응형
+<img src="https://user-images.githubusercontent.com/53036141/168415974-51148869-f2c1-477c-8ef8-ba111e2c9d0e.gif"  width="480" height="450"/>
+
+</div>
+</details>
+
+<details>
+<summary>Post Page</summary>
+<div markdown="1">
+  
+- 컨텐츠 작성및 생성
+<img src="https://user-images.githubusercontent.com/53036141/168416113-9ddcd53b-5b2a-4d83-8895-c307223e6d72.gif"  width="480" height="450"/>
+
+- 컨텐츠 수정및 삭제
+ <img src="https://user-images.githubusercontent.com/53036141/168416143-6af0f766-25b3-4764-a82b-ae4f3070747d.gif"  width="480" height="450"/>
+
+- 컨텐츠 해결완료
+<img src="https://user-images.githubusercontent.com/53036141/168416164-392d7f01-bebe-44dc-a431-de5298aaed4b.gif"  width="480" height="450"/>
+
+- 파이어베이스 Image Storage 활용한 이미지 업로드
+<img src="https://user-images.githubusercontent.com/53036141/168416199-4d063d9c-7a12-4e0a-8ac4-e9b2fc9367a6.gif"  width="480" height="450"/>
+
+- 컨텐츠 생성에러 처리모달
+<img src="https://user-images.githubusercontent.com/53036141/168416235-b436ae2c-2ab8-49b0-95b3-3778831d95f3.gif"  width="480" height="450"/>
+
+- 컨텐츠 작성페이지 반응형
+<img src="https://user-images.githubusercontent.com/53036141/168416253-08580504-e840-4b7c-a18b-bc33a8a1ad36.gif"  width="480" height="450"/>
+
+
+
+</div>
+</details>
 
 <details>
 <summary> Login / Signup</summary>
-
 <div markdown="1">
   
 - Coala Signup
@@ -33,7 +75,9 @@
 </details>
 
 <details>
-<summary> MY Page</summary>
+
+
+<summary> My Page</summary>
 
 <div markdown="1">
   
@@ -48,21 +92,6 @@
 <details>
   
 <summary> Login / Signup</summary>
-
-<div markdown="1">
-  
-- Coala Signup
-  
-- Coala Login
-  
-- Github Login
-
-</div>
-</details>
-
-
-<details>
-<summary> Post</summary>
 
 <div markdown="1">
   
