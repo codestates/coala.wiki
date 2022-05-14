@@ -13,7 +13,7 @@
 <img src="https://user-images.githubusercontent.com/53036141/168415919-6e25df5e-9a5c-4cb3-9775-c145219c6356.gif"  width="480" height="450"/>
 
 - 메인페이지 반응형
-<img src="https://user-images.githubusercontent.com/53036141/168415974-51148869-f2c1-477c-8ef8-ba111e2c9d0e.gif"  width="480" height="450"/>
+<img src="https://user-images.githubusercontent.com/53036141/168416479-9d244428-9720-4d2d-a5dd-0c201fd5bcdb.gif"  width="480" height="450"/>
 
 </div>
 </details>
