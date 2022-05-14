@@ -78,7 +78,23 @@
 - **Basic** 
   - 위키작성, 와이어 프레임작성
 - **Front**
-  - ㅇㅇ
+- 1. 채팅방구현
+    - [socket.io](http://socket.io) 를 활용한 채팅방 구현.
+    - firebase(Image Storage) 활용한 이미지 전송기능.
+    - `react-ace` 라이브러리 활용한 코드에디터 전송기능.
+- 2. 사용자가 쓴게시글 에대한 아직 확인못한 알림 기능(댓글, 채팅메세지)
+    - 유저가 직접쓴 글에 누군가가 채팅혹은 댓글을 달면 유저에게 왔다는 알림이 가겠끔 구현.
+- 3. 무한스크롤 적용
+    - `react-query` 메서드 중 infinityQuery 를 활용한 무한스크롤 구현
+- 4. 에러,성공, confirm Modal 컴포넌트
+    - 재사용성 높여서 하나의 모달창으로 많은 표현을 할 수 있게끔 구현.
+- 5. 게시글 작성,수정 페이지 
+    - toast ui editor 를 활용하여 게시글 작성, 수정 구현.
+    - editor 안에 이미지는firebase(Image Storage) 활용하여 이미지 BackUrl 받아와서  editor에 저장.
+- 6. 전체 반응형적용.
+    - css media 키워드를 활용한 반응형 구현
+- 7. 게시글 컴포넌트 구현
+- 8. 게시글 디테일페이지
 
 </div>
 </details>
