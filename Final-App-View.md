@@ -118,16 +118,4 @@
 </div>
 </details>
 
-<details>
-<summary> Infinite Scroll</summary>
 
-<div markdown="1">
-  
-- Coala Signup
-  
-- Coala Login
-  
-- Github Login
-
-</div>
-</details>
