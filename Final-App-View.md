@@ -111,18 +111,18 @@
   
 - 사용자채팅방입장시 입장메시지
 
-<img src="https://user-images.githubusercontent.com/53036141/168426907-4d81561e-161c-40bb-8070-a38dfbb5f595.gif" width="480" height="450"/>
+<img src="https://user-images.githubusercontent.com/53036141/168426907-4d81561e-161c-40bb-8070-a38dfbb5f595.gif" width="600" height="450"/>
 
 - 메세지정송기능
 
-  <img src="https://user-images.githubusercontent.com/53036141/168427047-b879887e-ee45-4fdc-bc75-237d414f6cc5.gif" width="480" height="450"/>
+  <img src="https://user-images.githubusercontent.com/53036141/168427047-b879887e-ee45-4fdc-bc75-237d414f6cc5.gif" width="600" height="450"/>
 
 - 코드에디터 메시지로 전송
 
-  <img src="https://user-images.githubusercontent.com/53036141/168427070-5d532ec6-61d5-4922-9786-fdfa7a00308c.gif" width="480" height="450"/>
+  <img src="https://user-images.githubusercontent.com/53036141/168427070-5d532ec6-61d5-4922-9786-fdfa7a00308c.gif" width="600" height="450"/>
 - 이미지 업로드
 
-   <img src="https://user-images.githubusercontent.com/53036141/168427081-2ccb3183-6ab3-48f5-b978-0528359634e9.gif" width="480" height="450"/>
+   <img src="https://user-images.githubusercontent.com/53036141/168427081-2ccb3183-6ab3-48f5-b978-0528359634e9.gif" width="600" height="450"/>
 
 
 
