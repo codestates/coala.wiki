@@ -1,4 +1,4 @@
-## FINAL APP VIEW
+## HOME
 <details>
 <summary> Main Page</summary>
 <div markdown="1">
