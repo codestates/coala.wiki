@@ -8,7 +8,7 @@
 
 - 댓글,채팅 확인후 자동 알림삭제
 
-<img src="https://user-images.githubusercontent.com/53036141/168536684-5e79f16a-39cf-4e35-804d-58c24cda0b2c.gif" width="480" height="450"/>
+<img src="https://user-images.githubusercontent.com/53036141/168536684-5e79f16a-39cf-4e35-804d-58c24cda0b2c.gif" width="680" height="450"/>
 
 
 </div>
