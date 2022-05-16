@@ -11,7 +11,7 @@
 ## 신성한
 
 - **Position / role** : Back-end / member
-- **Stack** : ㅇㅇ
+- **Stack** : Java Script, Node.js, Express, mysql, JWT, Oauth, Sequelize, Socket.io, EC2, ALB, RDS, Route53, S3, Cloud Front, ACM
 <details>
 <summary>🧑‍💻Contribution</summary>
 <div markdown="1">
@@ -19,8 +19,18 @@
 - **Basic** 
   - 위키작성, 와이어 프레임작성
 - **Back**
-  - ㅇㅇ
-
+  - 채팅방 구현
+    - socket.io를 활용한 채팅방 구현
+  - 글 작성한 유저가 채팅방 접속 시 접속중 확인 기능
+  - 비밀번호 암호화
+  - 채팅, 댓글 알림 구현
+    - 작성한 유저가 채팅방에 접속되어 있지 않을 경우 채팅 알림 기능
+    - 댓글 작성시 댓글 알림 기능
+  - Route 분기
+  - DB 구축 및 관리
+  - CRUD 기능 구현
+  - swagger를 이용한 API문서
+  - 서버 에러 핸들링
 </div>
 </details>
 
