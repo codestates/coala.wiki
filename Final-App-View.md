@@ -109,11 +109,11 @@
 
 <div markdown="1">
   
-- 사용자채팅방입장시 입장메시지
+- 사용자 채팅방 입장시 입장메시지
 
 <img src="https://user-images.githubusercontent.com/53036141/168426907-4d81561e-161c-40bb-8070-a38dfbb5f595.gif" width="600" height="450"/>
 
-- 메세지정송기능
+- 메세지 전송기능
 
   <img src="https://user-images.githubusercontent.com/53036141/168427047-b879887e-ee45-4fdc-bc75-237d414f6cc5.gif" width="600" height="450"/>
 
