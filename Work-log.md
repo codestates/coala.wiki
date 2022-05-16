@@ -42,22 +42,32 @@
 <summary>🧑‍💻Contribution</summary>
 <div markdown="1">
 
-- **Common** 
-  - 위키작성
-    - Work log, Team rule
-
-- **Server**
-  - **Home**
-    - 컨텐츠 불러오기 
-  - **Login, Logout, sign up, sign out**
-    - 컨텐츠 불러오기 
-  - **Database**
-  - **Deploy**
-
-- **Client**
-  - **Login**
-    -깃헙 로그인 구현
-
+- **Basic**
+    - 위키작성, 리드미작성
+    - DB Diagram 제작
+    - 발표자료(PPT, 대본, 발표) ,팀 노션 작성
+    - 개발 초기환경 세팅 (사용스택 설치, 서버 - ESLint,Prettier)
+- **Front**
+    - 컨텐츠 댓글작성, 댓글 리스트 구현
+    - 글 작성 유저 채팅방 접속시 표시기능
+    - Admin 페이지 구현
+        - 권한 있는 유저의 경우만 관리자 페이지 접근하도록 구현
+        - 모든유저 정보 강제 탈퇴 권한
+        - 모든게시글 삭제 권한
+- **Back**
+    - 데이터베이스 구축 및 관리
+    - Mysql을 이용하여 데이터 저장 (Work bench 사용)
+    - Sequelize 를 이용한 테이블, 씨드 생성, 수정, 삭제 (Sequlize-Cli 사용)
+    - MVC 패턴을 이용하여 Controller 구축
+        - Admin : 유저검색, 탈퇴, 게시글 검색 구현
+        - Content : 게시글작성, 수정, 삭제, 게시글 정보가져오기, 댓글 작성, 삭제 구현
+        - Contents : 모든 컨텐츠 불러오기, 유저별 컨텐츠 목록 불러오기
+        - Users : 로그인, 깃헙 로그인, 로그아웃, 회원가입, 회원탈퇴, 유저정보변경
+        - Token : 토큰생성, 쿠키로 토큰전달, 토큰 검증
+    - **Deploy**
+        - EC2, 로드밸런서, route53, ACM을 이용한 https 인증
+        - RDS를 이용한 데이터 관리 (Mysql 사용)
+        - S3, CloudFront, route53, ACM을 이용한 https 인증
 </div>
 </details>
 
