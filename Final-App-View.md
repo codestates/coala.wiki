@@ -63,6 +63,16 @@
 </details>
 
 <details>
+<summary> Detail Page</summary>
+<div markdown="1">
+  <img src="https://user-images.githubusercontent.com/53036141/168537222-ec1b0935-8c21-42d2-9222-5e20f7664da3.gif"  width="480" height="450"/>
+
+
+</div>
+</details>
+
+
+<details>
 <summary> Login / Signup</summary>
 <div markdown="1">
   
