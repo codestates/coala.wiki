@@ -64,7 +64,7 @@
 ## 최민혁
 
 - **Position / role** : Front-end / member
-- **Stack** : ㅇㅇ
+- **Stack** : js, react, redux, react-query, axios, styled-components
 <details>
 <summary>🧑‍💻Contribution</summary>
 <div markdown="1">
@@ -72,7 +72,27 @@
 - **Basic** 
   - 위키작성, 와이어 프레임작성
 - **Front**
-  - ㅇㅇ
+- 1. 회원가입 기능 구현
+    - 상태관리를 통한 약관동의 기능 구현
+    - 이메일, 패스워드에 대한 유효성 검사
+    - 조건 충족시 api 요청후 회원가입 완료 
+- 2. 로그인 기능 구현
+    - 인풋창 초기화 버튼 기능
+    - 아이디 비밀번호 입력시 api 요청후 로그인.
+- 3. 마이페이지 기능 구현
+    - css를 이용한 btn 툴팁 기능
+    - api 요청을 통해 유저의 정보 및 유저가 작성한 게시글 열람 가능
+    - useRef 와 firebase를 통해 유저의 이미지 변경
+    - username, password 변경 및 회원탈퇴 Modal 기능 구현
+- 4. 사이트 로딩 기능
+    - 애니메이션 css 를 활용하여 무한으로 360도 회전하는 로딩로고 기능 구현
+- 5. 좋아요 기능
+    - 각 게시글에 like, unlike 기능 구현
+    - total like 가 4자리 이상시 숫자열이 예)2300 => 2.3k 로 치환되는 사용자 친화적인 기능 구현 
+- 6. 전체 반응형 적용.
+    - css media 키워드를 활용한 반응형 구현
+- 7. 로그아웃 기능 구현.
+    - logout 버튼 클릭시 페이지 api 요청 후 로그아웃이 되고 재 렌더링
 
 </div>
 </details>
