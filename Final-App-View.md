@@ -65,7 +65,7 @@
   
 - 유저, 게시글 삭제
 
-![어드민 삭](https://user-images.githubusercontent.com/81334373/168120464-c716f204-06ee-4532-874b-12283ec7dc19.gif)
+<img src="https://user-images.githubusercontent.com/81334373/168524859-84b67406-186a-422e-bc88-600c0fce64c5.gif"  width="480" height="450"/>
   
 - Coala Login
   
@@ -86,25 +86,13 @@
 - Coala Login
   
 - Github Login
-
-</div>
-</details>
-<details>
-  
-<summary> Login / Signup</summary>
-
-<div markdown="1">
-  
-- Coala Signup
-  
-- Coala Login
-  
-- Github Login
+<img src="https://user-images.githubusercontent.com/81334373/168524859-84b67406-186a-422e-bc88-600c0fce64c5.gif"  width="480" height="450"/>
 
 </div>
 </details>
 
 <details>
+
 <summary> Chatting</summary>
 
 <div markdown="1">
