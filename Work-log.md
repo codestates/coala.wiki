@@ -1,7 +1,7 @@
 # **Team Coala🐨**
 ***
 ## 팀원 소개
-|<img src="https://user-images.githubusercontent.com/81334373/168234927-2800787a-1b6d-4239-a586-a2272564b0da.png" width="100" height="100"/>|<img src="https://cdn.discordapp.com/attachments/918179432664018944/974216973321916426/unknown.png" width="100" height="100"/>|<img src="https://cdn.discordapp.com/attachments/965506153251491852/975534823290597436/KakaoTalk_Photo_2022-05-16-08-05-34.jpeg" width="100" height="100"/>|<img src="https://cdn.discordapp.com/attachments/965505616560918540/974210113567088670/KakaoTalk_Image_2022-05-07-02-07-59.jpeg" width="100" height="100"/>|
+|<img src="https://user-images.githubusercontent.com/81334373/168234927-2800787a-1b6d-4239-a586-a2272564b0da.png" width="100" height="100"/>|<img src="https://cdn.discordapp.com/attachments/918179432664018944/974216973321916426/unknown.png" width="100" height="100"/>|<img src="https://cdn.discordapp.com/attachments/918179432664018944/975590337290571797/unknown.png" width="100" height="100"/>|<img src="https://cdn.discordapp.com/attachments/965505616560918540/974210113567088670/KakaoTalk_Image_2022-05-07-02-07-59.jpeg" width="100" height="100"/>|
 |-|-|-|-|
 |신성한|정여진|최민혁|최성민|
 |[holy-sin](https://github.com/holy-sin)|[duwls8910](https://github.com/duwls8910)|[minheock](https://github.com/minheock)|[sungmin-choi](https://github.com/sungmin-choi)|
