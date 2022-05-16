@@ -40,6 +40,8 @@
 - 컨텐츠 작성페이지 반응형
 <img src="https://user-images.githubusercontent.com/53036141/168416253-08580504-e840-4b7c-a18b-bc33a8a1ad36.gif"  width="480" height="450"/>
 
+- 해결완료후 댓글 작성
+![댓글](https://user-images.githubusercontent.com/81334373/168527290-61638131-6682-4583-a3be-a4d216824c1d.gif)
 
 
 </div>
