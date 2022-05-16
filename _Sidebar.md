@@ -9,7 +9,6 @@
 
 + **Client**
 - [Wire frame](https://github.com/codestates/im37project08/wiki/Wire-frame)
-- [Prototype](https://github.com/codestates/im37project08/wiki/Prototype)
 + **Server**
 - [DB schema](https://github.com/codestates/im37project08/wiki/DB-schema)
 - [API](https://github.com/codestates/im37project08/wiki/API)
