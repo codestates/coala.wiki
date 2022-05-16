@@ -1,7 +1,7 @@
 # **Team Coala🐨**
 ***
 ## 팀원 소개
-|<img src="https://media.discordapp.net/attachments/918179432664018944/975765055545180170/unknown.png" width="100" height="100"/>|<img src="https://cdn.discordapp.com/attachments/918179432664018944/974216973321916426/unknown.png" width="100" height="100"/>|<img src="https://media.discordapp.net/attachments/918179432664018944/975765123887149106/unknown.png" width="100" height="100"/>|<img src="![image](https://user-images.githubusercontent.com/81334373/168614878-54d7a987-c6a8-43de-ba43-09b3213eb21d.png)" width="100" height="100"/>|
+|<img src="https://media.discordapp.net/attachments/918179432664018944/975765055545180170/unknown.png" width="100" height="100"/>|<img src="https://cdn.discordapp.com/attachments/918179432664018944/974216973321916426/unknown.png" width="100" height="100"/>|<img src="https://media.discordapp.net/attachments/918179432664018944/975765123887149106/unknown.png" width="100" height="100"/>|<img src="https://user-images.githubusercontent.com/81334373/168614878-54d7a987-c6a8-43de-ba43-09b3213eb21d.png" width="100" height="100"/>|
 |-|-|-|-|
 |신성한|정여진|최민혁|최성민|
 |[holy-sin](https://github.com/holy-sin)|[duwls8910](https://github.com/duwls8910)|[minheock](https://github.com/minheock)|[sungmin-choi](https://github.com/sungmin-choi)|
