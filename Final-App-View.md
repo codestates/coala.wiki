@@ -163,4 +163,16 @@
 </div>
 </details>
 
+<details>
+<summary>Page loding</summary>
+
+<div markdown="1">
+  
+- 페이지 로딩
+
+![페이지로딩](https://user-images.githubusercontent.com/83929406/168600157-3808f230-137e-4cf0-8a18-8cacaaa0509b.gif)
+
+</div>
+</details>
+
 
