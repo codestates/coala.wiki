@@ -78,9 +78,14 @@
 <summary> Login / Signup</summary>
 <div markdown="1">
   
-- 회원가입
+- 약관동의
 
-![회원가입](https://user-images.githubusercontent.com/83929406/168593915-0af45921-dbeb-4038-952e-6ac5891d1d38.gif)
+![약관동의](https://user-images.githubusercontent.com/83929406/168596574-f44e47c2-852b-4633-90a9-af56f5091679.gif)
+
+-회원가입
+
+![회원가입](https://user-images.githubusercontent.com/83929406/168596612-5e80f382-7867-4cd9-8f88-7f5d8264a890.gif)
+
 
 - 로그인
 
