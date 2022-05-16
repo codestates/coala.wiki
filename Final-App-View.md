@@ -54,6 +54,7 @@
 - Coala Login
   
 - Github Login
+<img src="https://user-images.githubusercontent.com/81334373/168524859-84b67406-186a-422e-bc88-600c0fce64c5.gif"  width="800" height=374"/>
 
 </div>
 </details>
@@ -65,7 +66,7 @@
   
 - 유저, 게시글 삭제
 
-<img src="https://user-images.githubusercontent.com/81334373/168524859-84b67406-186a-422e-bc88-600c0fce64c5.gif"  width="480" height="450"/>
+<img src=""  width="480" height="450"/>
   
 - Coala Login
   
@@ -86,7 +87,7 @@
 - Coala Login
   
 - Github Login
-<img src="https://user-images.githubusercontent.com/81334373/168524859-84b67406-186a-422e-bc88-600c0fce64c5.gif"  width="480" height="450"/>
+
 
 </div>
 </details>
