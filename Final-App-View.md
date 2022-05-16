@@ -1,5 +1,20 @@
 ## HOME
 <details>
+<summary> Header </summary>
+<div markdown="1">
+  
+- 확인못한 댓글,채팅 알림기능
+<img src="https://user-images.githubusercontent.com/53036141/168536385-37aa7bec-0510-449f-a694-2f9b3cc4af6e.gif" width="380" height="450"/>
+
+- 댓글,채팅 확인후 자동 알림삭제
+
+<img src="https://user-images.githubusercontent.com/53036141/168536684-5e79f16a-39cf-4e35-804d-58c24cda0b2c.gif" width="480" height="450"/>
+
+
+</div>
+</details>
+
+<details>
 <summary> Main Page</summary>
 <div markdown="1">
   
