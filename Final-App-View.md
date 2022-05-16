@@ -58,6 +58,8 @@
 - 해결완료후 댓글 작성
 ![댓글](https://user-images.githubusercontent.com/81334373/168527290-61638131-6682-4583-a3be-a4d216824c1d.gif)
 
+- 좋아요 기능
+![좋아요](https://user-images.githubusercontent.com/83929406/168594971-5c546916-d57e-4d9c-bc6b-5a8e416897f5.gif)
 
 </div>
 </details>
@@ -76,10 +78,14 @@
 <summary> Login / Signup</summary>
 <div markdown="1">
   
-- Coala Signup
-  
-- Coala Login
-  
+- 회원가입
+
+![회원가입](https://user-images.githubusercontent.com/83929406/168593915-0af45921-dbeb-4038-952e-6ac5891d1d38.gif)
+
+- 로그인
+
+![로그인](https://user-images.githubusercontent.com/83929406/168593943-f0cf9e38-a1be-4e2e-b068-77826a46e9a0.gif)
+
 - Github Login
 ![깃헙로그](https://user-images.githubusercontent.com/81334373/168525432-90a47353-da11-42b3-986f-2529e00797ec.gif)
 
@@ -112,11 +118,14 @@
 
 <div markdown="1">
   
-- Coala Signup
+- 내 계정 삭제
   
-- Coala Login
+![계정삭제](https://user-images.githubusercontent.com/83929406/168594171-9818e837-3190-43fd-ac17-d32cfa4514ce.gif)
+
+- 유저 정보 변경
   
-- Github Login
+![회원정보수정](https://user-images.githubusercontent.com/83929406/168594201-bf4ba0a4-d62f-46ac-ba81-dc78d92086d7.gif)
+
 
 
 </div>
