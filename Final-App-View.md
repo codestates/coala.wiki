@@ -164,7 +164,7 @@
 </details>
 
 <details>
-<summary>Page loding</summary>
+<summary>Page Loading</summary>
 
 <div markdown="1">
   
