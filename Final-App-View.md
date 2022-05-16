@@ -54,7 +54,8 @@
 - Coala Login
   
 - Github Login
-<img src="https://user-images.githubusercontent.com/81334373/168524859-84b67406-186a-422e-bc88-600c0fce64c5.gif"  width="800" height=374"/>
+![깃헙로그](https://user-images.githubusercontent.com/81334373/168525432-90a47353-da11-42b3-986f-2529e00797ec.gif)
+
 
 </div>
 </details>
@@ -64,13 +65,15 @@
 
 <div markdown="1">
   
-- 유저, 게시글 삭제
+- 모든 유저, 모든 게시글 불러오기
+![어드민불러오기](https://user-images.githubusercontent.com/81334373/168526569-76a606ea-850d-4d6f-b586-bf30cfddad4f.gif)
+  
+- 유저 강제 탈퇴
+![어드민유저삭제](https://user-images.githubusercontent.com/81334373/168526575-96e8176e-524b-4444-9d1a-0b4d3d99e3ab.gif)
+  
+- 게시글 삭제
+![어드민게시글삭제](https://user-images.githubusercontent.com/81334373/168526580-126b7c77-4b4f-4cc8-b0b5-95233bd3e7f3.gif)
 
-<img src=""  width="480" height="450"/>
-  
-- Coala Login
-  
-- Github Login
 
 </div>
 </details>
