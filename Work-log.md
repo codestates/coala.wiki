@@ -37,7 +37,10 @@
 ## 정여진
 
 - **Position / role** : Full-stack / leader
-- **Stack** : ㅇㅇ
+- **Stack** : 
+  - Java Script, Node.js, Express, mysql, JWT, Oauth, Sequelize
+  - React, React Query, Redux, React Router, styled Component, Axios
+  - EC2, ALB, RDS, Route53, S3, Cloud Front, ACM
 <details>
 <summary>🧑‍💻Contribution</summary>
 <div markdown="1">
